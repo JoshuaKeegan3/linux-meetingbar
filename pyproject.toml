@@ -1,0 +1,12 @@
+[project]
+name = "linux-meetingbar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "icalendar>=7.0.0",
+    "python-dateutil>=2.9.0.post0",
+    "pytz>=2025.2",
+    "recurring-ical-events>=3.8.1",
+]
